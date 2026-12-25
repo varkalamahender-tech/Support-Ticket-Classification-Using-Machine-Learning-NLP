@@ -226,7 +226,7 @@ Through this project, I gained practical experience in:
 - Classification techniques.
 - Model saving and prediction using Joblib.
 
-## 👩‍💻 Author
+##  Author
 
 **VARKALA MAHENDER**
 
